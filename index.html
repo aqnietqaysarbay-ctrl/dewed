@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | E-commerce product page</title>
+
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+      header {
+        display: flex;
+        flex-direction: row;
+        gap: 80px;
+        align-items: center;
+        font-family: sans-serif;
+        color: rgba(0, 0, 0, 0.621);
+        font-weight: 100;
+        padding-bottom: 20px;
+        border-bottom: 1px solid rgba(128, 128, 128, 0.513);
+      }
+      .inhead {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+        align-items: center;
+        padding-left: 500px;
+      }
+      .texthead {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        align-items: center;
+        font-family: sans-serif;
+        color: rgba(0, 0, 0, 0.621);
+        font-weight: 100;
+      }
+      .container {
+        display: flex;
+        gap: 70px;
+        width: 1100px;
+        justify-content: space-between;
+        height: auto;
+        margin-top: 60px;
+      }
+      .right img {
+        display: flex;
+        flex-direction: column;
+        width: 480px;
+        border-radius: 15px;
+      }
+      .inright {
+        display: flex;
+        flex-direction: row;
+        width: 478px;
+        justify-content: space-between;
+        padding-top: 30px;
+      }
+      .inright img {
+        width: 90px;
+      }
+      .price {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+      }
+      .left {
+        width: 480px;
+      }
+      .last {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+      }
+      .menu {
+        display: none;
+      }
+      .one:hover,
+      .onecopy:hover {
+        border: 3px solid hsl(26, 100%, 50%);
+        box-sizing: border-box;
+        transition: 0.2s;
+        opacity: 0.5;
+      }
+      .two:hover,
+      .twocopy:hover {
+        border: 3px solid hsl(26, 100%, 50%);
+        box-sizing: border-box;
+        transition: 0.2s;
+        opacity: 0.5;
+      }
+      .three:hover,
+      .threecopy:hover {
+        border: 3px solid hsl(26, 100%, 50%);
+        box-sizing: border-box;
+        transition: 0.2s;
+        opacity: 0.5;
+      }
+      .four:hover,
+      .fourcopy:hover {
+        border: 3px solid hsl(26, 100%, 50%);
+        box-sizing: border-box;
+        transition: 0.2s;
+        opacity: 0.5;
+      }
+      .bur {
+        display: none;
+      }
+      .rightcopy {
+        position: absolute;
+        background-color: rgba(0, 0, 0, 0.74);
+        padding-left: 500px;
+        padding-right: 500px;
+        padding-top: 150px;
+        padding-bottom: 80px;
+        display: none;
+      }
+      .rightcopy img {
+        display: flex;
+        flex-direction: column;
+        width: 480px;
+        border-radius: 15px;
+      }
+      .incopy {
+        display: flex;
+        flex-direction: row;
+        width: 478px;
+        justify-content: space-between;
+        padding-top: 30px;
+      }
+      .incopy img {
+        width: 90px;
+      }
+      .rightcopynext {
+        display: block;
+        z-index: 2000;
+      }
+      .rightcopy {
+        display: none;
+      }
+
+      .rightcopynext {
+        display: block;
+        z-index: 2000;
+      }
+
+      @media screen and (max-width: 468px) {
+        body {
+          width: 468px;
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        .menu {
+          display: flex;
+        }
+        .container {
+          width: auto;
+
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          margin: 0px;
+        }
+        header {
+          display: flex;
+          flex-direction: row;
+          gap: 20px;
+          font-weight: 100;
+          padding-bottom: 20px;
+          background-color: white;
+          border: none;
+          justify-content: start;
+          width: 440px;
+          padding: 10px;
+        }
+        .inhead {
+          padding: 0px;
+          margin-left: 110px;
+        }
+        header .texthead {
+          display: none;
+        }
+        .inright {
+          display: none;
+        }
+        .right img {
+          width: 468px;
+          padding: 0;
+          border-radius: 0%;
+        }
+        .left {
+          width: 420px;
+          padding-left: 30px;
+        }
+        .last {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          width: 370px;
+        }
+        .last p {
+          padding: 20px;
+          width: 210px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        .last .plus {
+          padding-right: 0px;
+          padding-left: 30px;
+        }
+        .last .minus {
+          padding-left: 0px;
+          padding-right: 30px;
+        }
+        .on {
+          width: 1000px;
+        }
+        .last span {
+          width: 800px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+
+        .bur {
+          display: none;
+        }
+
+        .burr {
+          display: block;
+        }
+        .bur {
+          z-index: 1000;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img class="menu" src="images/icon-menu.svg" alt="" />
+      <img src="images/logo.svg" alt="" />
+      <div class="texthead">
+        <p>Collections</p>
+        <p>Men</p>
+        <p>Women</p>
+        <p>About</p>
+        <p>Contact</p>
+      </div>
+      <div class="inhead">
+        <img
+          style="width: 20px; height: 20px"
+          src="images/icon-cart.svg"
+          alt=""
+        />
+        <img
+          style="width: 40px; height: 40px"
+          src="images/image-avatar.png"
+          alt=""
+        />
+      </div>
+    </header>
+    <div class="rightcopy">
+      <img
+        class="closecopy"
+        style="width: 25px; padding: 15px; padding-left: 450px"
+        src="images/icon-close.svg"
+        alt=""
+      />
+      <img class="copyimg" src="images/image-product-1.jpg" alt="" />
+      <div class="incopy">
+        <img
+          class="onecopy"
+          src="images/image-product-1-thumbnail.jpg"
+          alt=""
+        />
+        <img
+          class="twocopy"
+          src="images/image-product-2-thumbnail.jpg"
+          alt=""
+        />
+        <img
+          class="threecopy"
+          src="images/image-product-3-thumbnail.jpg"
+          alt=""
+        />
+        <img
+          class="fourcopy"
+          src="images/image-product-4-thumbnail.jpg"
+          alt=""
+        />
+      </div>
+    </div>
+
+    <div class="container">
+      <div
+        style="
+          position: absolute;
+          background-color: white;
+          width: 250px;
+          height: 1200px;
+          padding-left: 20px;
+          font-family: sans-serif;
+          font-size: 18px;
+          font-weight: 900;
+          line-height: 35px;
+          top: 0px;
+          padding: 30px;
+        "
+        class="bur"
+      >
+        <img class="close" src="images/icon-close.svg" alt="" />
+        <p>Collections</p>
+        <p>Men</p>
+        <p>Women</p>
+        <p>About</p>
+        <p>Contact</p>
+      </div>
+
+      <div class="right">
+        <img class="mainimg" src="images/image-product-1.jpg" alt="" />
+        <div class="inright">
+          <img class="one" src="images/image-product-1-thumbnail.jpg" alt="" />
+          <img class="two" src="images/image-product-2-thumbnail.jpg" alt="" />
+          <img
+            class="three"
+            src="images/image-product-3-thumbnail.jpg"
+            alt=""
+          />
+          <img class="four" src="images/image-product-4-thumbnail.jpg" alt="" />
+        </div>
+      </div>
+      <div class="left">
+        <p
+          style="
+            font-family: sans-serif;
+            color: rgba(0, 0, 0, 0.586);
+            font-weight: 600;
+            font-size: 13px;
+            margin-bottom: -30px;
+          "
+        >
+          SNEAKER COMPANY
+        </p>
+        <p
+          class="big"
+          style="font-family: sans-serif; font-weight: 900; font-size: 50px"
+        >
+          Fall Limited Edition Sneakers
+        </p>
+        <p
+          style="
+            font-family: sans-serif;
+            color: rgba(0, 0, 0, 0.569);
+            font-weight: 500;
+            line-height: 27px;
+            font-size: 17px;
+          "
+        >
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they'll withstand everything
+          the weather can offer.
+        </p>
+        <div class="price">
+          <p style="font-family: sans-serif; font-weight: 900; font-size: 30px">
+            $125.00
+          </p>
+          <p
+            style="
+              color: white;
+              background-color: black;
+              border-radius: 5px;
+
+              width: 28px;
+              height: 12px;
+              padding: 10px;
+              font-family: sans-serif;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              font-weight: 800;
+            "
+          >
+            50%
+          </p>
+        </div>
+        <p
+          style="
+            font-family: sans-serif;
+            font-size: 17px;
+            font-weight: 500;
+            text-decoration: line-through;
+            margin-top: -15px;
+          "
+        >
+          $250.00
+        </p>
+        <div class="last">
+          <p
+            class="on"
+            style="
+              background-color: aliceblue;
+              height: 35px;
+              color: hsl(26, 100%, 55%);
+              font-family: sans-serif;
+              font-weight: 900;
+              font-size: 20px;
+              padding: 10px;
+              padding-left: 30px;
+              padding-right: 30px;
+              border-radius: 10px;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+            "
+          >
+            <img class="minus" id="minus" src="images/icon-minus.svg" alt="" />
+            <span
+              id="number"
+              style="color: black; padding-left: 30px; padding-right: 30px"
+              >0</span
+            >
+            <img class="plus" id="plus" src="images/icon-plus.svg" alt="" />
+          </p>
+          <p
+            style="
+              background-color: hsl(26, 100%, 55%);
+              padding: 20px;
+              display: flex;
+              flex-direction: row;
+              gap: 20px;
+              font-family: sans-serif;
+              font-weight: 800;
+              font-size: 16px;
+              padding-left: 60px;
+              padding-right: 80px;
+              border-radius: 10px;
+              height: 15px;
+            "
+          >
+            <img src="images/icon-cart.svg" alt="" /> Add to cart
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="scr.js"></script>
+  </body>
+</html>
